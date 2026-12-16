@@ -1,0 +1,542 @@
+{
+ "profile": {
+  "name": "Hashem Al-Rabiee",
+  "title": "Data Analyst · BI & Data Automation",
+  "tagline": "I build Power BI dashboards and automated data workflows that turn messy business data into clear KPIs and faster decisions.",
+  "about": "I'm a Data Analyst focused on Business Intelligence: Power BI, DAX and SQL, from data modeling to the dashboards people actually use. I also automate data workflows with n8n and Google Apps Script, so reports stay up to date without manual work.\n\nHigh-Performing Graduate of Correlation One's USAID Advanced Data Analytics program (250+ hours), BIT graduate from Yarmouk University, and certified by IBM, Microsoft (AI-900), Google and DataCamp. I currently work as a DevOps Engineer at Zetaton, which gives me hands-on experience with Google Cloud, Firebase and production monitoring.\n\nBased in Amman, Jordan, and open to BI and data analyst roles, as well as freelance dashboard and automation projects.",
+  "badge_text": "Favikon Top 200 Creators — BI & Data Viz · Arabic · LinkedIn · #4 in BI & Data Viz Jordan · #61 Globally",
+  "stat_projects": "10+ BI & Data Projects",
+  "stat_hours": "250h+ Analytics Training",
+  "stat_data": "5.5K+ LinkedIn Followers",
+  "skills_tags": "Power BI,DAX,Power Query,SQL,Data Modeling,Excel,Python,Microsoft Fabric,n8n,Google Apps Script,Google Cloud,Business Analysis",
+  "photo_url": "https://github.com/hashemhussienalialrbee.png?size=460",
+  "id": 1
+ },
+ "contact": {
+  "headline": "Let's Turn Your Data Into Decisions",
+  "subtext": "Open to BI and data analyst roles, and to freelance Power BI dashboards and data automation projects. Based in Amman, Jordan, and available remotely.",
+  "email": "hashemhussienalialrbee@gmail.com",
+  "phone": "+962 777 235 693",
+  "linkedin": "https://www.linkedin.com/in/hashemalrabiee",
+  "cv_link": "https://drive.google.com/file/d/1fNyJXhRG-2bPVU67Lk6s4yXGcf3LdR8F/view",
+  "location": "Amman, Jordan",
+  "id": 1
+ },
+ "projects": [
+  {
+   "icon": "🏗️",
+   "category": "Data Warehousing & BI",
+   "title": "End-to-End Sales Data Warehouse",
+   "description": "Designed a star schema data warehouse (Fact_Sales with Customer, Product and Date dimensions), built the SQL ETL, and delivered a two-page Power BI report: an Executive Overview and an Advanced Analysis of products, segments and trends.",
+   "tools": "SQL,Star Schema,ETL,Power BI,DAX",
+   "metrics": "Total Sales:5.17M,YoY Growth:+49%,Customers:350",
+   "github_url": "https://github.com/hashemhussienalialrbee/End-to-End-Sales-Data-Warehouse-BI-Project",
+   "image_url": "https://raw.githubusercontent.com/hashemhussienalialrbee/End-to-End-Sales-Data-Warehouse-BI-Project/maingit-config--user.name%22hashemhussienalialrbee%22/Sales%20Data%20Warehouse%20Implementation/04_PowerBI/Executive%20Overview.png",
+   "order": 0,
+   "id": 11
+  },
+  {
+   "icon": "🎓",
+   "category": "Machine Learning",
+   "title": "Student Dropout Prediction",
+   "description": "A team machine learning project (3 members) that predicts whether a student is likely to drop out, using a 10,000-record Kaggle dataset. Covered data cleaning, EDA, preprocessing with SMOTE for class imbalance, and three classification models (Logistic Regression, Decision Tree, Random Forest) tuned with GridSearchCV and Stratified 5-Fold Cross-Validation. EDA highlighted academic performance (CGPA), attendance, and stress as key factors linked to dropout.",
+   "tools": "Python, Pandas, NumPy, Scikit-learn, Imbalanced-learn, Matplotlib, Seaborn, Jupyter",
+   "metrics": "Records:10K,Models:3,Best F1:0.57,Max Recall:0.76",
+   "github_url": "https://github.com/hashemhussienalialrbee/Student-Dropout-Prediction",
+   "image_url": "",
+   "order": 1,
+   "id": 10
+  },
+  {
+   "icon": "💰",
+   "category": "Financial Analytics",
+   "title": "Finance Performance Dashboard",
+   "description": "Analyzed $26.8M revenue across departments, identified key drivers, and enabled KPI tracking including $13.07M net profit at 48.7% margin.",
+   "tools": "Power BI,DAX,Data Modeling",
+   "metrics": "Revenue:$26.8M,Net Profit:$13.07M,Margin:48.7%",
+   "github_url": "https://github.com/hashemhussienalialrbee/Finance-Performance",
+   "image_url": "",
+   "order": 2,
+   "id": 1
+  },
+  {
+   "icon": "🎯",
+   "category": "Customer Analytics",
+   "title": "Customer Segmentation Dashboard",
+   "description": "Analyzed 2,000 customers and $755K revenue to identify high-value segments and support targeted marketing strategies.",
+   "tools": "Power BI,Segmentation,EDA",
+   "metrics": "Customers:2,000,Revenue:$755K",
+   "github_url": "https://github.com/hashemhussienalialrbee/Customer-Segmentation",
+   "image_url": "https://raw.githubusercontent.com/hashemhussienalialrbee/Customer-Segmentation/maingit-config--user.name%22hashemhussienalialrbee%22/Customer_Segmentation/Customer_Segmentation.png",
+   "order": 3,
+   "id": 3
+  },
+  {
+   "icon": "🏆",
+   "category": "Sales Analytics",
+   "title": "Sales & Employee Performance",
+   "description": "Analyzed $10.48M in sales across 30K+ transactions. Identified top performer at $260K and improved data-driven performance tracking.",
+   "tools": "Power BI,DAX,SQL",
+   "metrics": "Sales:$10.48M,Units Sold:30K",
+   "github_url": "https://github.com/hashemhussienalialrbee/Sales-Employee",
+   "image_url": "https://raw.githubusercontent.com/hashemhussienalialrbee/Sales-Employee/maingit-config--user.name%22hashemhussienalialrbee%22/Overview.png",
+   "order": 4,
+   "id": 2
+  },
+  {
+   "icon": "🤖",
+   "category": "AI Automation",
+   "title": "AI Data Analysis Telegram Bot",
+   "description": "Built an AI-powered Telegram bot using n8n that connects Google Gemini with Google Sheets. Users can query their data in natural language and receive instant analysis, KPI summaries, and business recommendations.",
+   "tools": "n8n,Google Gemini,Telegram API,Google Sheets,AI Agent",
+   "metrics": "",
+   "github_url": "",
+   "image_url": "",
+   "order": 5,
+   "id": 9
+  },
+  {
+   "icon": "👥",
+   "category": "HR Analytics",
+   "title": "HR Analytics Dashboard",
+   "description": "Built an HR analytics dashboard tracking workforce KPIs, headcount trends, and employee performance metrics to support data-driven HR decisions.",
+   "tools": "Power BI,DAX,KPI Analysis",
+   "metrics": "",
+   "github_url": "https://github.com/hashemhussienalialrbee/HR-Analytics",
+   "image_url": "https://raw.githubusercontent.com/hashemhussienalialrbee/HR-Analytics/maingit-config--user.name%22hashemhussienalialrbee%22/HR-Data-Analysis/HR-Analysis.png",
+   "order": 6,
+   "id": 4
+  },
+  {
+   "icon": "🚇",
+   "category": "Urban Analytics",
+   "title": "Urban Mobility Insights",
+   "description": "Power BI dashboard analyzing 2,000 trips by transport mode, weather, day and destination to reveal travel patterns, distance and speed trends.",
+   "tools": "Power BI,DAX,Data Visualization",
+   "metrics": "",
+   "github_url": "https://github.com/hashemhussienalialrbee/Urban-Mobility-Insights",
+   "image_url": "https://raw.githubusercontent.com/hashemhussienalialrbee/Urban-Mobility-Insights/maingit-config--user.name%22hashemhussienalialrbee%22/Urban%20Mobility%20Insights.png",
+   "order": 7,
+   "id": 7
+  },
+  {
+   "icon": "🏠",
+   "category": "Real Estate Analytics",
+   "title": "Housing Al Raha Dashboard",
+   "description": "Interactive Power BI dashboard analyzing property listings across 23 Saudi cities: night prices, ratings and property classifications, with an Arabic-localized interface.",
+   "tools": "Power BI,Data Modeling,DAX",
+   "metrics": "Cities:23,Avg Night Price:$307,Avg Rating:8.26",
+   "github_url": "https://github.com/hashemhussienalialrbee/Housing-Al-Raha-Dashboard-Company",
+   "image_url": "https://raw.githubusercontent.com/hashemhussienalialrbee/Housing-Al-Raha-Dashboard-Company/maingit-config--user.name%22hashemhussienalialrbee%22/Housing_Al_Raha.png",
+   "order": 8,
+   "id": 5
+  },
+  {
+   "icon": "👟",
+   "category": "Market Analytics",
+   "title": "Nike Jordan Data Analysis",
+   "description": "Performed exploratory data analysis on Nike Jordan product data to uncover sales trends, top SKUs, and regional performance insights.",
+   "tools": "Python,EDA,Data Visualization",
+   "metrics": "",
+   "github_url": "https://github.com/hashemhussienalialrbee/Nike-Jordan-Data-Analysis",
+   "image_url": "",
+   "order": 9,
+   "id": 6
+  },
+  {
+   "icon": "🤖",
+   "category": "AI & Personalization",
+   "title": "TasteLens — Graduation Project",
+   "description": "Smart restaurant recommendation system combining BI and AI. Led a team of 4 across data analysis, database, front-end and back-end, and built the Power BI dashboards and data models.",
+   "tools": "Power BI,SQL,Python,AI",
+   "metrics": "",
+   "github_url": "https://github.com/hashemhussienalialrbee/TasteLens",
+   "image_url": "",
+   "order": 10,
+   "id": 8
+  }
+ ],
+ "tools": [
+  {
+   "icon": "📊",
+   "name": "Power BI",
+   "description": "Dashboards & DAX",
+   "order": 0,
+   "id": 1
+  },
+  {
+   "icon": "🗃️",
+   "name": "SQL",
+   "description": "Data Querying",
+   "order": 1,
+   "id": 2
+  },
+  {
+   "icon": "📋",
+   "name": "Excel",
+   "description": "Analysis & Reporting",
+   "order": 2,
+   "id": 3
+  },
+  {
+   "icon": "🐍",
+   "name": "Python",
+   "description": "EDA & Analytics",
+   "order": 3,
+   "id": 4
+  },
+  {
+   "icon": "🔢",
+   "name": "DAX",
+   "description": "Data Modeling",
+   "order": 4,
+   "id": 5
+  },
+  {
+   "icon": "☁️",
+   "name": "Azure AI",
+   "description": "AI Fundamentals (AI-900)",
+   "order": 5,
+   "id": 6
+  },
+  {
+   "icon": "🧹",
+   "name": "Data Cleaning",
+   "description": "EDA & Prep",
+   "order": 6,
+   "id": 7
+  },
+  {
+   "icon": "📈",
+   "name": "KPI Analysis",
+   "description": "Performance Tracking",
+   "order": 7,
+   "id": 8
+  },
+  {
+   "icon": "⚡",
+   "name": "n8n",
+   "description": "Workflow Automation",
+   "order": 8,
+   "id": 9
+  }
+ ],
+ "skills": [
+  {
+   "category": "📊 Business Intelligence",
+   "name": "Power BI",
+   "percentage": 0,
+   "order": 0,
+   "id": 1
+  },
+  {
+   "category": "📊 Business Intelligence",
+   "name": "DAX & Data Modeling",
+   "percentage": 0,
+   "order": 1,
+   "id": 2
+  },
+  {
+   "category": "📊 Business Intelligence",
+   "name": "KPI Analysis",
+   "percentage": 0,
+   "order": 2,
+   "id": 3
+  },
+  {
+   "category": "📊 Business Intelligence",
+   "name": "Data Visualization",
+   "percentage": 0,
+   "order": 3,
+   "id": 4
+  },
+  {
+   "category": "🗃️ Data & Analytics",
+   "name": "SQL",
+   "percentage": 0,
+   "order": 4,
+   "id": 5
+  },
+  {
+   "category": "🗃️ Data & Analytics",
+   "name": "Excel & Power Query",
+   "percentage": 0,
+   "order": 5,
+   "id": 6
+  },
+  {
+   "category": "🗃️ Data & Analytics",
+   "name": "Data Cleaning & EDA",
+   "percentage": 0,
+   "order": 6,
+   "id": 7
+  },
+  {
+   "category": "🗃️ Data & Analytics",
+   "name": "Python (Pandas)",
+   "percentage": 0,
+   "order": 7,
+   "id": 8
+  },
+  {
+   "category": "💼 Business & Strategy",
+   "name": "Business Analysis",
+   "percentage": 0,
+   "order": 8,
+   "id": 9
+  },
+  {
+   "category": "💼 Business & Strategy",
+   "name": "Performance Reporting",
+   "percentage": 0,
+   "order": 9,
+   "id": 10
+  },
+  {
+   "category": "💼 Business & Strategy",
+   "name": "Data-Driven Strategy",
+   "percentage": 0,
+   "order": 10,
+   "id": 11
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "name": "Azure AI Fundamentals",
+   "percentage": 0,
+   "order": 11,
+   "id": 12
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "name": "Machine Learning Basics",
+   "percentage": 0,
+   "order": 12,
+   "id": 13
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "name": "AI-Based Analytics",
+   "percentage": 0,
+   "order": 13,
+   "id": 14
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "name": "n8n Workflow Automation",
+   "percentage": 0,
+   "order": 14,
+   "id": 15
+  }
+ ],
+ "experience": [
+  {
+   "period": "Sep 2026 – Present",
+   "title": "DevOps Engineer",
+   "organization": "Zetaton · Remote",
+   "bullets": "Designed an IAM role matrix and least-privilege service accounts across Google Cloud and Firebase.\nBuilt and own the Firebase → Slack monitoring and alerting setup, so issues reach the team as soon as they happen.\nPrepared a Google Cloud cost review report for management, analyzing usage and spend and recommending optimizations.\nAutomate deployment workflows to make releases faster and more reliable.",
+   "order": 0,
+   "id": 4
+  },
+  {
+   "period": "2024 – 2026",
+   "title": "Freelance BI Developer / Data Analyst",
+   "organization": "Project-Based",
+   "bullets": "Built Power BI dashboards to track KPIs and business performance.\nDeveloped data models and DAX measures for reporting and analysis.\nUsed SQL, Power Query, and Python for data preparation and analysis.\nAnalyzed datasets to identify trends, anomalies, and performance gaps.\nTranslated raw data into actionable insights for business decisions.",
+   "order": 1,
+   "id": 1
+  },
+  {
+   "period": "Oct 2024 – Mar 2025",
+   "title": "Advanced Data Analytics Trainee",
+   "organization": "Correlation One — USAID Program",
+   "bullets": "Completed 250+ hours of training in data analytics.\nPerformed data cleaning, EDA, and visualization using Python and Power BI.\nRecognized as High-Performing Graduate.",
+   "order": 2,
+   "id": 2
+  },
+  {
+   "period": "Apr 2025 – Jun 2026",
+   "title": "Student Ambassador",
+   "organization": "Al Hussein Technical University (HTU) · HTUX",
+   "bullets": "Represented HTU and HTUX platform at Yarmouk University campus.\nPromoted digital skills, UX design, and tech career opportunities to students.\nParticipated in events including MedRoots Summit and HTU Career Day as an official ambassador.",
+   "order": 3,
+   "id": 3
+  }
+ ],
+ "education": [
+  {
+   "icon": "🤖",
+   "degree": "AI & ML Track",
+   "field": "Artificial Intelligence & Machine Learning",
+   "institution": "Coach You (Jordan River Foundation, funded by ILO)",
+   "period": "Jul 2026 – Nov 2026",
+   "description": "Completed a training program that aims to improve digital skills and employment opportunities for youth in Jordan. Implemented by Jordan River Foundation, funded by the International Labour Organization (ILO), and delivered by Coach You.",
+   "order": 0,
+   "id": 4
+  },
+  {
+   "icon": "🎓",
+   "degree": "Bachelor's Degree",
+   "field": "Business Information Technology",
+   "institution": "Yarmouk University · Jordan",
+   "period": "2021 – 2026",
+   "description": "",
+   "order": 1,
+   "id": 1
+  },
+  {
+   "icon": "🏅",
+   "degree": "Advanced Data Analytics Trainee",
+   "field": "",
+   "institution": "Correlation One — USAID Program",
+   "period": "Oct 2024 – Mar 2025",
+   "description": "250+ hours · Recognized as High-Performing Graduate",
+   "order": 2,
+   "id": 2
+  },
+  {
+   "icon": "🌐",
+   "degree": "Global Virtual Exchange (GVE)",
+   "field": "International Program",
+   "institution": "Shenandoah University · USA",
+   "period": "",
+   "description": "",
+   "order": 3,
+   "id": 3
+  }
+ ],
+ "languages": [
+  {
+   "flag": "🇯🇴",
+   "name": "Arabic",
+   "level": "Native",
+   "order": 1,
+   "id": 1
+  },
+  {
+   "flag": "🇬🇧",
+   "name": "English",
+   "level": "Professional",
+   "order": 2,
+   "id": 2
+  }
+ ],
+ "certifications": [
+  {
+   "category": "📊 Data & BI",
+   "title": "Tech for Jobs — Advanced Data Analytics",
+   "issuer": "USAID / Correlation One",
+   "date": "Jun 2025",
+   "image_url": "",
+   "order": 0,
+   "id": 1
+  },
+  {
+   "category": "📊 Data & BI",
+   "title": "Data Analyst in Power BI",
+   "issuer": "DataCamp",
+   "date": "Jul 2025",
+   "image_url": "",
+   "order": 1,
+   "id": 2
+  },
+  {
+   "category": "📊 Data & BI",
+   "title": "Foundations of Business Intelligence",
+   "issuer": "Google",
+   "date": "Apr 2026",
+   "image_url": "",
+   "order": 2,
+   "id": 12
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "title": "IBM Data Analyst Professional Certificate",
+   "issuer": "IBM",
+   "date": "Feb 2025",
+   "image_url": "",
+   "order": 3,
+   "id": 5
+  },
+  {
+   "category": "📊 Data & BI",
+   "title": "Power BI Intensive",
+   "issuer": "Qafza Tech",
+   "date": "",
+   "image_url": "",
+   "order": 4,
+   "id": 3
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "title": "Microsoft Azure AI Fundamentals (AI-900)",
+   "issuer": "Microsoft",
+   "date": "Feb 2026",
+   "image_url": "",
+   "order": 5,
+   "id": 6
+  },
+  {
+   "category": "📊 Data & BI",
+   "title": "Data Analytics & Business Intelligence",
+   "issuer": "HTU",
+   "date": "",
+   "image_url": "",
+   "order": 6,
+   "id": 4
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "title": "Claude 101",
+   "issuer": "Anthropic",
+   "date": "Oct 2026",
+   "image_url": "",
+   "order": 7,
+   "id": 13
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "title": "Fundamentals of Accelerated Computing with CUDA C/C++",
+   "issuer": "NVIDIA",
+   "date": "Dec 2024",
+   "image_url": "",
+   "order": 8,
+   "id": 7
+  },
+  {
+   "category": "🤖 Tech & AI",
+   "title": "Accelerating CUDA C++ Applications with Multiple GPUs",
+   "issuer": "NVIDIA",
+   "date": "Dec 2024",
+   "image_url": "",
+   "order": 9,
+   "id": 8
+  },
+  {
+   "category": "💼 Business & Leadership",
+   "title": "Business Analysis",
+   "issuer": "HTU",
+   "date": "",
+   "image_url": "",
+   "order": 10,
+   "id": 9
+  },
+  {
+   "category": "💼 Business & Leadership",
+   "title": "Leadership",
+   "issuer": "HTU",
+   "date": "",
+   "image_url": "",
+   "order": 11,
+   "id": 10
+  },
+  {
+   "category": "💼 Business & Leadership",
+   "title": "Management",
+   "issuer": "HTU",
+   "date": "",
+   "image_url": "",
+   "order": 12,
+   "id": 11
+  }
+ ]
+}
