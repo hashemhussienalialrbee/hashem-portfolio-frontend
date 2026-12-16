@@ -219,3 +219,25 @@
 .service-card ul { margin: 6px 0 0; padding-left: 18px; color: var(--pine-700); font-size: 14.5px; }
 .service-card li { margin-bottom: 4px; }
 .services__cta { margin-top: 32px; text-align: center; }
+
+/* Hero: bigger photo on desktop */
+@media (min-width: 861px) {
+  .hero__photo { width: 300px; height: 300px; }
+}
+
+/* Featured projects */
+.grid--featured { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); margin-bottom: 24px; }
+@media (max-width: 900px) { .grid--featured { grid-template-columns: 1fr; } }
+.project-card--featured { border: 1px solid var(--sage-200); }
+.project-card--featured h3 { font-size: 22px; }
+
+/* Activity "show all" */
+.activity__more { margin-top: 14px; background: none; border: 1px solid var(--surface-border); border-radius: 999px; padding: 8px 16px; font-size: 13.5px; color: var(--sage-700); }
+.activity__more:hover { background: var(--surface); }
+
+/* Arabic subtitle */
+.section-sub--ar { font-size: 15px; margin-top: -8px; }
+
+/* WhatsApp floating button */
+.whatsapp-fab { position: fixed; right: 20px; bottom: 84px; z-index: 60; width: 54px; height: 54px; border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px -8px rgba(0,0,0,.35); transition: transform .2s ease; }
+.whatsapp-fab:hover { transform: scale(1.06); }
