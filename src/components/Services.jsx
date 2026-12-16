@@ -26,6 +26,7 @@ export default function Services() {
         <p className="eyebrow">What I Can Do For You</p>
         <h2 className="section-title">Services</h2>
         <p className="section-sub">Freelance BI and data work for teams that want clearer numbers and less manual reporting.</p>
+        <p className="section-sub section-sub--ar" dir="rtl" lang="ar">خدمات Power BI وتحليل البيانات وأتمتة التقارير في عمّان، الأردن، وعن بُعد.</p>
         <div className="grid grid--services">
           {SERVICES.map((s) => (
             <article key={s.title} className="service-card card">
