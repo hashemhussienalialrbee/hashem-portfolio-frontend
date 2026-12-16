@@ -13,6 +13,7 @@ import Certifications from "../components/Certifications";
 import Activity from "../components/Activity";
 import Testimonials from "../components/Testimonials";
 import Contact from "../components/Contact";
+import WhatsAppButton from "../components/WhatsAppButton";
 
 const EMPTY = {
   profile: {}, contact: {}, projects: [], tools: [], skills: [],
@@ -27,6 +28,21 @@ export default function Home() {
 
   useEffect(() => {
     let cancelled = false;
+    let hasData = false;
+
+    // 1) Instant render from the static snapshot hosted with the site
+    //    (fast for visitors and search engines, even while the API wakes up).
+    fetch("/data.json")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((snap) => {
+        if (snap && !cancelled && !hasData) {
+          setData({ ...EMPTY, ...snap });
+          setLoading(false);
+        }
+      })
+      .catch(() => {});
+
+    // 2) Live data from the API replaces the snapshot when it arrives.
     async function load() {
       try {
         const [profile, contact, projects, tools, skills, experience, education,
@@ -37,12 +53,17 @@ export default function Home() {
           api.list("events"), api.list("testimonials"),
         ]);
         if (!cancelled) {
+          hasData = true;
           setData({ profile, contact, projects, tools, skills, experience, education,
             languages, certifications, workshops, events, testimonials });
           setLoading(false);
+          setError(null);
         }
       } catch (e) {
-        if (!cancelled) { setError(e.message); setLoading(false); }
+        if (!cancelled) {
+          setError((prev) => prev || e.message);
+          setLoading(false);
+        }
       }
     }
     load();
@@ -52,7 +73,7 @@ export default function Home() {
   if (loading) {
     return <div className="page-loading">Loading…</div>;
   }
-  if (error) {
+  if (error && !data.profile?.name) {
     return (
       <div className="page-loading">
         Couldn't connect to the server. Make sure the backend is running. <br />
@@ -76,6 +97,7 @@ export default function Home() {
       <Activity workshops={data.workshops} events={data.events} />
       <Testimonials testimonials={data.testimonials} />
       <Contact contact={data.contact} name={data.profile?.name} />
+      <WhatsAppButton phone={data.contact?.phone} />
     </>
   );
 }
