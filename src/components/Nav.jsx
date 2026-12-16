@@ -11,7 +11,7 @@ const LINKS = [
   ["#contact", "Contact"],
 ];
 
-export default function Nav({ name }) {
+export default function Nav({ name, base = "" }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -24,10 +24,10 @@ export default function Nav({ name }) {
   return (
     <header className={`nav ${scrolled ? "nav--scrolled" : ""}`}>
       <div className="container nav__inner">
-        <a href="#top" className="nav__brand">{name || "Hashem"}<span>.analytics</span></a>
+        <a href={`${base}#top`} className="nav__brand">{name || "Hashem Al-Rabiee"}<span>.analytics</span></a>
         <nav className="nav__links">
           {LINKS.map(([href, label]) => (
-            <a key={href} href={href}>{label}</a>
+            <a key={href} href={`${base}${href}`}>{label}</a>
           ))}
         </nav>
         <button className="nav__toggle" onClick={() => setOpen(!open)} aria-label="Open menu">
@@ -37,7 +37,7 @@ export default function Nav({ name }) {
       {open && (
         <div className="nav__mobile">
           {LINKS.map(([href, label]) => (
-            <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+            <a key={href} href={`${base}${href}`} onClick={() => setOpen(false)}>{label}</a>
           ))}
         </div>
       )}
