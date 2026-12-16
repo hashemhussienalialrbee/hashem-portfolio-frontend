@@ -4,6 +4,7 @@ import Nav from "../components/Nav";
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Projects from "../components/Projects";
+import Services from "../components/Services";
 import Tools from "../components/Tools";
 import Skills from "../components/Skills";
 import Experience from "../components/Experience";
@@ -65,6 +66,7 @@ export default function Home() {
       <Nav name={data.profile?.name} />
       <Hero profile={data.profile} />
       <About profile={data.profile} />
+      <Services />
       <Projects projects={data.projects} />
       <Tools tools={data.tools} />
       <Skills skills={data.skills} />
