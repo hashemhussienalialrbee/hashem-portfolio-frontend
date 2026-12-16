@@ -1,4 +1,6 @@
+import { Link } from "react-router-dom";
 import { resolveUrl } from "../api";
+import { CASE_STUDY_BY_GITHUB } from "../data/caseStudies";
 
 function ProjectCard({ p, featured }) {
   const tools = (p.tools || "").split(",").map((t) => t.trim()).filter(Boolean);
@@ -34,11 +36,18 @@ function ProjectCard({ p, featured }) {
           <span key={t}>{t}</span>
         ))}
       </div>
-      {p.github_url && (
-        <a href={p.github_url} target="_blank" rel="noreferrer" className="project-card__link">
-          View on GitHub ↗
-        </a>
-      )}
+      <div className="project-card__actions">
+        {CASE_STUDY_BY_GITHUB[p.github_url] && (
+          <Link to={`/projects/${CASE_STUDY_BY_GITHUB[p.github_url]}/`} className="project-card__link project-card__link--case">
+            Read case study →
+          </Link>
+        )}
+        {p.github_url && (
+          <a href={p.github_url} target="_blank" rel="noreferrer" className="project-card__link">
+            View on GitHub ↗
+          </a>
+        )}
+      </div>
     </article>
   );
 }
